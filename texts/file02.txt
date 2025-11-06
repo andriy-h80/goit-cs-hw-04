@@ -1,0 +1,4 @@
+
+Each process in an operating system has its own memory space.  
+Python is a popular programming language.   
+Using multiprocessing helps to speed up computation.

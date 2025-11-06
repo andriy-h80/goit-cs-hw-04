@@ -1,0 +1,4 @@
+
+Multithreading can sometimes cause race conditions.  
+Python provides libraries to work with queues and threads.
+Every process communicates through shared resources.  

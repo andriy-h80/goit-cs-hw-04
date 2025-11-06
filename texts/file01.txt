@@ -1,0 +1,4 @@
+
+Hello Python.  
+It supports multithreading for faster execution.  
+Developers often use it to manage multiple tasks efficiently.
